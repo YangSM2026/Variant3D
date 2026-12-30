@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.part
+.DS_Store
+.venv/
+raw/
+.openai/
+private/
+cohort/
+*.vcf.gz
+*.vcf.bgz
+*.bcf
+*.bam
+*.cram
+

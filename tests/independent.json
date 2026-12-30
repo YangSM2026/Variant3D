@@ -1,0 +1,251 @@
+{
+  "MEN1_pdb": {
+    "mapped_distinct": 90,
+    "observed_distinct": 467,
+    "close_pairs": 113,
+    "sizes": [
+      50,
+      23,
+      4,
+      2,
+      2
+    ],
+    "possible_close_pairs": 1190,
+    "analytic_mean": 43.80025916497413,
+    "independent_seed": 27182,
+    "independent_draws": 19999,
+    "simulated_mean": 43.70948547427371,
+    "exceed": 0
+  },
+  "MEN1_af": {
+    "mapped_distinct": 90,
+    "observed_distinct": 442,
+    "close_pairs": 114,
+    "sizes": [
+      52,
+      23,
+      4,
+      2
+    ],
+    "possible_close_pairs": 1192,
+    "analytic_mean": 48.983285621941086
+  },
+  "AIP_pdb": {
+    "mapped_distinct": 2,
+    "observed_distinct": 127,
+    "close_pairs": 0,
+    "sizes": [],
+    "possible_close_pairs": 306,
+    "analytic_mean": 0.03824521934758155
+  },
+  "AIP_af": {
+    "mapped_distinct": 2,
+    "observed_distinct": 273,
+    "close_pairs": 0,
+    "sizes": [],
+    "possible_close_pairs": 650,
+    "analytic_mean": 0.01750700280112045
+  },
+  "GH1_pdb": {
+    "mapped_distinct": 9,
+    "observed_distinct": 73,
+    "close_pairs": 0,
+    "sizes": [],
+    "possible_close_pairs": 73,
+    "analytic_mean": 1.0
+  },
+  "GH1_af": {
+    "mapped_distinct": 9,
+    "observed_distinct": 64,
+    "close_pairs": 0,
+    "sizes": [],
+    "possible_close_pairs": 59,
+    "analytic_mean": 1.0535714285714286
+  },
+  "GHR_pdb": {
+    "mapped_distinct": 10,
+    "observed_distinct": 82,
+    "close_pairs": 2,
+    "sizes": [
+      3
+    ],
+    "possible_close_pairs": 105,
+    "analytic_mean": 1.4227642276422765
+  },
+  "GHR_af": {
+    "mapped_distinct": 10,
+    "observed_distinct": 85,
+    "close_pairs": 2,
+    "sizes": [
+      3
+    ],
+    "possible_close_pairs": 95,
+    "analytic_mean": 1.1974789915966386
+  },
+  "RET_pdb": {
+    "mapped_distinct": 12,
+    "observed_distinct": 211,
+    "close_pairs": 3,
+    "sizes": [
+      2,
+      2,
+      2
+    ],
+    "possible_close_pairs": 410,
+    "analytic_mean": 1.2213947190250507
+  },
+  "RET_af": {
+    "mapped_distinct": 30,
+    "observed_distinct": 732,
+    "close_pairs": 8,
+    "sizes": [
+      5,
+      2,
+      2,
+      2,
+      2
+    ],
+    "possible_close_pairs": 1674,
+    "analytic_mean": 2.721737570361732
+  },
+  "CASR_pdb": {
+    "mapped_distinct": 64,
+    "observed_distinct": 449,
+    "close_pairs": 46,
+    "sizes": [
+      25,
+      4,
+      3,
+      3,
+      2,
+      2
+    ],
+    "possible_close_pairs": 1126,
+    "analytic_mean": 22.570155902004455
+  },
+  "CASR_af": {
+    "mapped_distinct": 104,
+    "observed_distinct": 653,
+    "close_pairs": 77,
+    "sizes": [
+      25,
+      15,
+      6,
+      4,
+      4,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2
+    ],
+    "possible_close_pairs": 1633,
+    "analytic_mean": 41.0861996072868
+  },
+  "GCK_pdb": {
+    "mapped_distinct": 201,
+    "observed_distinct": 334,
+    "close_pairs": 402,
+    "sizes": [
+      188,
+      2
+    ],
+    "possible_close_pairs": 924,
+    "analytic_mean": 333.96989804175433
+  },
+  "GCK_af": {
+    "mapped_distinct": 201,
+    "observed_distinct": 342,
+    "close_pairs": 409,
+    "sizes": [
+      188,
+      3
+    ],
+    "possible_close_pairs": 960,
+    "analytic_mean": 330.9152647013428
+  },
+  "LDLR_pdb": {
+    "mapped_distinct": 271,
+    "observed_distinct": 569,
+    "close_pairs": 514,
+    "sizes": [
+      130,
+      42,
+      17,
+      17,
+      13,
+      12,
+      11,
+      9,
+      4,
+      2,
+      2
+    ],
+    "possible_close_pairs": 1517,
+    "analytic_mean": 343.44566078368274
+  },
+  "LDLR_af": {
+    "mapped_distinct": 271,
+    "observed_distinct": 563,
+    "close_pairs": 490,
+    "sizes": [
+      128,
+      36,
+      18,
+      16,
+      15,
+      11,
+      10,
+      9,
+      6,
+      3,
+      2,
+      2,
+      2,
+      2
+    ],
+    "possible_close_pairs": 1534,
+    "analytic_mean": 354.7428936240147
+  },
+  "IGF1R_pdb": {
+    "mapped_distinct": 13,
+    "observed_distinct": 109,
+    "close_pairs": 5,
+    "sizes": [
+      4,
+      2
+    ],
+    "possible_close_pairs": 108,
+    "analytic_mean": 1.4311926605504588
+  },
+  "IGF1R_af": {
+    "mapped_distinct": 18,
+    "observed_distinct": 334,
+    "close_pairs": 4,
+    "sizes": [
+      4
+    ],
+    "possible_close_pairs": 338,
+    "analytic_mean": 0.9299239359119599
+  },
+  "INS_pdb": {
+    "mapped_distinct": 15,
+    "observed_distinct": 33,
+    "close_pairs": 21,
+    "sizes": [
+      12
+    ],
+    "possible_close_pairs": 68,
+    "analytic_mean": 13.522727272727273
+  },
+  "INS_af": {
+    "mapped_distinct": 0,
+    "observed_distinct": 7,
+    "close_pairs": 0,
+    "sizes": [],
+    "possible_close_pairs": 7,
+    "analytic_mean": 0.0
+  }
+}

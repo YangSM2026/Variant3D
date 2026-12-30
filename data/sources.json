@@ -1,0 +1,166 @@
+{
+  "sources": {
+    "mane.gff.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.4/MANE.GRCh38.v1.4.refseq_genomic.gff.gz",
+      "sha256": "27b89d5e2e2be63bfef23902d85f6cebeece6e9f80ab05c2be119fd7d41558a7"
+    },
+    "mane.txt.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.4/MANE.GRCh38.v1.4.summary.txt.gz",
+      "sha256": "4b3992457556e302a5e47e18a305bb4763718377696ca37d5a6b34df7db630d2"
+    },
+    "clinvar.vcf.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar.vcf.gz",
+      "sha256": "07b38748dea10d07dbd2a49b39fc6cd405af0b3f6f8184172ac2f0c59606c667"
+    },
+    "NP_001357188.2.fa": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_001357188.2&db=protein&report=fasta&retmode=text",
+      "sha256": "94797f3ca25e4db3aed5059021b7468aeeebc8af4fa2c6b37dbc4cc0029192c3"
+    },
+    "3U84.pdb": {
+      "url": "https://files.rcsb.org/download/3U84.pdb",
+      "sha256": "3295834e0e748d64e255cf27f639dcf88492d481d878252ab1c1ee336dc41e0c"
+    },
+    "AF-O00255-F1-model_v6.pdb": {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-O00255-F1-model_v6.pdb",
+      "sha256": "0330bf45970ce35c1b45d87445ec0aea486bb71c58d8d1156571eda0f38f6fe2"
+    },
+    "NP_003968.3.fa": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_003968.3&db=protein&report=fasta&retmode=text",
+      "sha256": "80ff5640d8989032139f6d134868acd6a3c99cee59f88b2a51bc79b03e0b031c"
+    },
+    "4AIF.pdb": {
+      "url": "https://files.rcsb.org/download/4AIF.pdb",
+      "sha256": "c0db6b1937f3989e0e6c12ebded70171d3a201dda9efba6fa845a2c21623d400"
+    },
+    "AF-O00170-F1-model_v6.pdb": {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-O00170-F1-model_v6.pdb",
+      "sha256": "6332aae414e64d1d55384fd1e7db8d2e84a379d7a9d9ade05e003f1e8c7f615f"
+    },
+    "NP_000506.2.fa": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_000506.2&db=protein&report=fasta&retmode=text",
+      "sha256": "eed82f54f9caf8d2a55e51d03be3b0c33ad38cdcf62994e4499906ef2ee31e42"
+    },
+    "3HHR.pdb": {
+      "url": "https://files.rcsb.org/download/3HHR.pdb",
+      "sha256": "9b1cc5f726cf5681b0e0c58faf1967585012003028d27d2c21feabe805a13693"
+    },
+    "AF-P01241-F1-model_v6.pdb": {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-P01241-F1-model_v6.pdb",
+      "sha256": "f6f499e5cdc9adc4e71839c24c611dfebb2a13d34a856c5a50f7b8e6f3c24de0"
+    },
+    "NP_000154.1.fa": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_000154.1&db=protein&report=fasta&retmode=text",
+      "sha256": "89c77db639d852f277ff3c6f1b96803ba6030d61a201c74ab65f668f7785f0a0"
+    },
+    "AF-P10912-F1-model_v6.pdb": {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-P10912-F1-model_v6.pdb",
+      "sha256": "ae6614fc36f2417d41c23b95a27d158e9119297aaecac3163d82369582868d60"
+    },
+    "NP_066124.1.fa": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_066124.1&db=protein&report=fasta&retmode=text",
+      "sha256": "6b14e3bdd63ee014b42d21ac9fa2d23c2a1eed744953145408e9ea27e4fd9d6c"
+    },
+    "2IVS.pdb": {
+      "url": "https://files.rcsb.org/download/2IVS.pdb",
+      "sha256": "b4a2011e3d8fd4279d23a2cfaee9e43580dffae61dc0b0aa1bfc61943e0e473a"
+    },
+    "AF-P07949-F1-model_v6.pdb": {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-P07949-F1-model_v6.pdb",
+      "sha256": "e91e604b805f3f8edd20aee6c44cba150faff7ab80d0ae2c9e263d099e0ebcbc"
+    },
+    "NP_000379.3.fa": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_000379.3&db=protein&report=fasta&retmode=text",
+      "sha256": "4e7dbe144348255ca80cdb5c736904df98f13fec3348c0353f98d0ec64b95da5"
+    },
+    "5K5S.pdb": {
+      "url": "https://files.rcsb.org/download/5K5S.pdb",
+      "sha256": "5666fafe3207543e3830737887a29ca065012edbe4fb3fc396dc7a03eb2477dc"
+    },
+    "AF-P41180-F1-model_v6.pdb": {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-P41180-F1-model_v6.pdb",
+      "sha256": "2cb4db0fa17162937d3fd5e2edbf95ab68bb3b6de786685e4c0175a97082eb24"
+    },
+    "NP_000153.1.fa": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_000153.1&db=protein&report=fasta&retmode=text",
+      "sha256": "0ceb0bbe12da11b36c5e643451f47af79fee0741dab722b8759759938247ae27"
+    },
+    "1V4S.pdb": {
+      "url": "https://files.rcsb.org/download/1V4S.pdb",
+      "sha256": "adaa363e69977f32d074bcb6d334fd0ebab9d5e5504f1cf47b41c51ecb860d1a"
+    },
+    "AF-P35557-F1-model_v6.pdb": {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-P35557-F1-model_v6.pdb",
+      "sha256": "24b4919ad9fc7217608fafae53646dcf8cb4ebf67eb42ee648515d6a369d6416"
+    },
+    "NP_000518.1.fa": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_000518.1&db=protein&report=fasta&retmode=text",
+      "sha256": "12f28cd52874b2155d1845665bd78e1db3a2019389a24c63ed3f0fd534ebd66d"
+    },
+    "1N7D.pdb": {
+      "url": "https://files.rcsb.org/download/1N7D.pdb",
+      "sha256": "aad7ef07bed08bcecd296bee12003df8f8b3f114b75fec1945f6e973277858c3"
+    },
+    "AF-P01130-F1-model_v6.pdb": {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-P01130-F1-model_v6.pdb",
+      "sha256": "5f6638efcb2cdf0ae493aa879f0f81441de285c226c59eaa33652ea078974c9e"
+    },
+    "NP_000866.1.fa": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_000866.1&db=protein&report=fasta&retmode=text",
+      "sha256": "684d5ceec9ee5bc2827f6d408edb54ea1f90b147cd056dfcc8af169c60702857"
+    },
+    "1K3A.pdb": {
+      "url": "https://files.rcsb.org/download/1K3A.pdb",
+      "sha256": "b0756aa4eb3787c789c81f55648175a0793639243c8e2e22765d983ea8e925c7"
+    },
+    "AF-P08069-F1-model_v6.pdb": {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-P08069-F1-model_v6.pdb",
+      "sha256": "9f6b7fc7b7603ecf15810c65bdf4bba1b1518afaa4520cad953aca0d1fcb463f"
+    },
+    "NP_000198.1.fa": {
+      "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_000198.1&db=protein&report=fasta&retmode=text",
+      "sha256": "a06fe8c586ebc89ae181aff70d45c43dfe66ef8e9e9182802abb0e6abe981564"
+    },
+    "1TRZ.pdb": {
+      "url": "https://files.rcsb.org/download/1TRZ.pdb",
+      "sha256": "cac675a9117f65874c7136b105eec2f8b41394f3308bf59be39ee4285e09c78b"
+    },
+    "AF-P01308-F1-model_v6.pdb": {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-P01308-F1-model_v6.pdb",
+      "sha256": "fe62888f30a158bc3a4ee162dceb0b91501ac83213f4c8972d90e12c5a480122"
+    },
+    "chr3.fa.gz": {
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr3.fa.gz",
+      "sha256": "8085449fc0da498712ce08476ebe06dfc885a5421cb742eebacf35bcf1c9fce1"
+    },
+    "chr7.fa.gz": {
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr7.fa.gz",
+      "sha256": "455aa4c3faee9fbb952799db56a918dbc6850317c3c9c345e3b74e69d316a21a"
+    },
+    "chr17.fa.gz": {
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr17.fa.gz",
+      "sha256": "9acaede8d9b0a190489b49ebf38063bc69897c0d5f125c7549a6f7ee91a0b3c0"
+    },
+    "chr5.fa.gz": {
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr5.fa.gz",
+      "sha256": "a29cb40486d4fcfcae187594809846df4cd4f10169045965bec987395ad714a2"
+    },
+    "chr15.fa.gz": {
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr15.fa.gz",
+      "sha256": "0e0d988d6cbdf9fe424e1847a2278aa3ff9636b08663a6dd32c046f001dcf427"
+    },
+    "chr11.fa.gz": {
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr11.fa.gz",
+      "sha256": "2d8357fd5caa888cd4b6c16ebd6c249250fbc03d940447666de21d91f371726c"
+    },
+    "chr19.fa.gz": {
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr19.fa.gz",
+      "sha256": "e56423c5fb8d06fd34f6c9ddd7b7cb40aa97cd73c8f3e5b6a3a41ea4556cd4e8"
+    },
+    "chr10.fa.gz": {
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr10.fa.gz",
+      "sha256": "4425ab3327d51791e1c2361ffb283bb732ca77cfa1d76b9118d0f8eae1a568c8"
+    }
+  },
+  "atlas_sha256": "f52feb1e2a18ab94ce8f0af40ea402de7dcd84e31edac2fb4e94be11c2298db5",
+  "clinvar_date": "2026-12-28"
+}

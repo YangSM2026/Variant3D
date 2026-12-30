@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';worker-src blob:;style-src 'unsafe-inline';img-src data:;connect-src 'none';form-action 'none';base-uri 'none'">
+<title>Variant3D · Human protein variant explorer</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header><div class="wrapper top">
+<div class="brand"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#06836f" stroke-width="2.8" fill="none"><path d="M7 12L21 5L34 13L33 27L19 35L6 26Z M7 12L19 20L34 13M19 35V20"/></g><g fill="#047365"><circle cx="7" cy="12" r="4.6"/><circle cx="19" cy="35" r="4"/><circle cx="34" cy="13" r="4"/></g><circle cx="19" cy="20" r="5.5" fill="#ef744e" stroke="white" stroke-width="1.5"/></svg>Variant<span>3D</span></div>
+<nav aria-label="Analysis"><button data-page="explore" class="active">Structure</button><button data-page="variants">Variant table</button><button data-page="methods">Methods</button></nav>
+<div class="right flex"><span class="private"><i data-ic="lock"></i>Local only</span><button class="secondary" id="export"><i data-ic="down"></i> Export</button><button class="primary" id="import"><i data-ic="plus"></i>Import data</button>
+<div class="menu" id="menu" hidden><button id="ppt">Edit figure in PowerPoint <small>.pptx</small></button><button id="csv">Variants in this view <small>.tsv</small></button><button id="pairs">Close pairs <small>.tsv</small></button><button id="report">Analysis and audit <small>.json</small></button><button id="batch">All genes, current settings <small>.tsv</small></button></div>
+</div></div></header>
+<main class="wrapper">
+<section class="heading"><div><div class="flex title"><h1>Protein variant explorer</h1></div>
+<div class="meta" id="origin"></div></div>
+<div class="source"><button id="restore">ClinVar example</button><button id="own">My cohort</button></div></section>
+<div id="notice" hidden></div>
+<section class="toolbar" id="controls">
+<label>Protein<select id="gene"></select></label>
+<label>Structure<select id="structure"><option value="pdb">Experimental · PDB</option><option value="af">Predicted · AlphaFold</option></select></label>
+<label id="qualbox" hidden>Min. pLDDT<select id="quality"><option value="0">All sites</option><option>50</option><option selected>70</option><option>90</option></select></label>
+<label id="groupbox"><span id="groupname">ClinVar classification</span><select id="group"></select></label>
+<label>Pair distance<select id="radius"><option value="6">6 Å</option><option value="8" selected>8 Å</option><option value="10">10 Å</option><option value="12">12 Å</option><option value="15">15 Å</option></select></label>
+<button class="settings secondary" id="settings" title="Permutation settings" aria-label="Permutation settings"><i data-ic="settings"></i></button>
+</section>
+<section id="explore">
+<div class="layout">
+<div class="model panel">
+<div class="stage">
+<div class="stagehead"><div><div class="pname" id="protein"></div><div id="ident"></div></div><div class="flex tools">
+<button class="glass" id="spin" title="Rotate automatically" aria-label="Rotate automatically"><i data-ic="play"></i></button>
+<button class="glass" id="home" title="Reset view" aria-label="Reset view"><i data-ic="home"></i></button>
+<button class="glass" id="full" title="Expand viewer" aria-label="Expand viewer"><i data-ic="full"></i></button></div></div>
+<div class="canvasbox"><canvas id="proteinView" tabindex="0" aria-label="Interactive 3D protein. Rotate with arrows or drag. Select residues in this view or the variant table."></canvas><div id="hover" hidden></div></div>
+<div class="floattools"><button id="zoomIn" aria-label="Zoom in" class="glass"><i data-ic="plus"></i></button><button id="zoomOut" aria-label="Zoom out" class="glass"><i data-ic="minus"></i></button></div>
+<div class="stagebottom"><div class="legend"><span class="linked">Linked</span><span class="isolated">Isolated</span><span class="selected">Selected</span></div>
+<div class="flex toggles"><button id="edges" class="on" aria-pressed="true">Contacts</button><button id="dots" class="on" aria-pressed="true">Sites</button><button id="style">Trace</button></div></div>
+</div>
+<div class="track"><div class="between"><h3>Residue map</h3><small id="trackSubtitle"></small></div><div id="sequence"></div><div class="between small"><div id="trackLegend"></div><button id="seeTable" class="textbtn">View variants <i data-ic="arrow"></i></button></div></div>
+</div>
+<aside>
+<div id="stats" class="panel side"></div>
+<div id="inspect" class="panel side"></div>
+</aside>
+</div>
+<div class="panel below"><div class="between"><div><h2>Spatial clusters</h2><p id="clusterSummary" class="small"></p></div><button class="secondary" id="showAll">Show all sites</button></div><div id="clusters" class="scroll"></div></div>
+</section>
+<section id="variants" hidden class="panel below">
+<div class="between filterbox"><div><h2>Variant table</h2><p id="rowCount" class="small"></p></div><div class="flex"><input id="query" type="search" aria-label="Search variant table" placeholder="Variant, position or ID"><select id="status" aria-label="Mapping status"><option value="all">All rows</option><option>Mapped</option><option>Unresolved</option><option>Low confidence</option></select></div></div>
+<div class="scroll" id="grid"></div>
+<div class="between pages"><span id="pageInfo"></span><div class="flex"><button id="prev" class="secondary">Previous</button><button id="next" class="secondary">Next</button></div></div>
+<div id="audit"></div></section>
+<section class="panel below docs" id="methods" hidden>
+<h2>Reading the structure</h2>
+<p>Variant3D places human missense variants on a reference protein structure. Markers denote reference Cα atoms. Their positions are shared by all substitutions at the same residue. The app does not predict mutant folds, pathogenicity, binding affinity or treatment response.</p>
+<p>Drag to rotate, use the wheel to zoom, or shift-drag to pan. Select a marker to inspect its neighbors. The residue map follows the complete NCBI RefSeq protein, including precursor residues. The ribbon is a smoothed illustration of the Cα trace. Coordinates come from the original structure, with gaps preserved. The exported PowerPoint uses an editable Cα projection in the current orientation.</p>
+<h2>Coordinate coverage</h2>
+<p>Only exact amino acid matches to the MANE Select RefSeq protein enter the analysis. Missing coordinates, construct differences and excluded residues remain visible in the table. For AlphaFold, pLDDT measures local confidence. The default minimum of 70 is adjustable. High local confidence does not establish reliable distances between domains. No predicted aligned error filter is applied.</p>
+<div id="coverage" class="scroll"></div>
+<h2>Spatial clustering</h2>
+<p>Two distinct mapped sites form a close pair if their Cα separation is at most the selected radius and their RefSeq positions differ by more than two. The default is 8 Å. Connected components of two or more sites form the displayed clusters. A chain of contacts can span more than the selected radius. Isolating a component changes the view only.</p>
+<p>The global test asks whether the selected set has more close pairs than expected. The app chooses the comparison set according to the input.</p>
+<ul>
+<li><b>All groups.</b> The same number of unique sites is sampled without replacement from all eligible coordinates of that structure.</li>
+<li><b>ClinVar or grouped rows without sample IDs.</b> The same number of distinct sites is sampled from all observed, eligible variant positions in the selected protein. A site enters the selected set if any of its records has the chosen label. Mixed classifications at a site are possible.</li>
+<li><b>Phenotype groups with sample IDs.</b> The app shuffles group membership among labeled carriers with a mapped variant in this protein. Each person’s variants stay together. The test statistic is the fraction of all distinct site pairs that qualify as close. A draw with fewer than two sites scores zero. At least two carriers are needed per arm. Unlabeled samples are omitted from the phenotype test.</li>
+</ul>
+<p>Permutation P = (1 + draws at least as large as observed) / (1 + number of draws). The band is the middle 95% of the simulated null, not a confidence interval for an effect. The test applies to the entire selection. Components and individual residues receive no P value. Single-view P values are unadjusted. The batch TSV provides Holm-adjusted results within that export.</p>
+<p>Use prespecified groups, structures and distances. Family relatedness, variant ascertainment, coverage, local mutation probabilities and phenotype confounding can bias these comparisons. This exploratory test assumes exchangeable units. Do not interpret public ClinVar submissions as a patient cohort.</p>
+<h2>Input and privacy</h2>
+<p>Use GRCh38 single-nucleotide variants, reference-checked protein substitutions, or full-length protein FASTA for a supported gene. The input dialog explains the formats. Sample names are converted to local numeric indices. Group labels and genomic positions can be sensitive. External links open only when clicked and identify the requested database entry. No cohort data are uploaded. Exports remain your responsibility.</p>
+<h2>Data and references</h2>
+<p><a href="https://www.ncbi.nlm.nih.gov/clinvar/docs/downloads/">NCBI ClinVar</a> · <a href="https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.4/">MANE Select v1.4</a> · <a href="https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/">UCSC hg38</a> · <a href="https://www.rcsb.org/">RCSB PDB</a> · <a href="https://alphafold.ebi.ac.uk/faq">AlphaFold DB</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, EMBL-EBI and Google DeepMind, adapted to Cα coordinates and confidence values) · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5985282/">Background on spatial variant analyses</a>.</p>
+</section>
+<footer><span>Variant3D 1.0.0</span><button id="clear" hidden class="textbtn">Clear local cohort</button><span>GRCh38 · MANE Select v1.4</span><span>For research use only</span></footer>
+</main>
+<dialog id="dialog" aria-labelledby="modalTitle">
+<div class="between"><h2 id="modalTitle">Import a cohort</h2><button class="icon" data-close="dialog" aria-label="Close"><i data-ic="x"></i></button></div>
+<p class="small">Files are processed locally. Use coded IDs and one phenotype label per person.</p>
+<div class="tabs"><button data-mode="table" class="active">Protein variants</button><button data-mode="vcf">Genomic VCF</button><button data-mode="fasta">Protein FASTA</button></div>
+<div id="guide"></div><div class="drop"><i data-ic="up"></i><b id="pick">Choose a file or drop it here</b><small>Plain text, gzip or BGZF</small><input type="file" id="file" aria-label="Choose variant data"></div>
+<textarea id="paste" rows="4" spellcheck="false" placeholder="Or paste records here" aria-label="Paste records"></textarea>
+<div id="extra" hidden><label>Optional phenotype table &nbsp; <small>sample,group</small><input type="file" id="phenos"></label></div>
+<p id="inputError" role="alert" hidden></p>
+<div class="between"><button class="textbtn" id="exampleFile">Download example</button><button class="primary" id="run">Analyze data<i data-ic="arrow"></i></button></div>
+</dialog>
+<dialog id="prefs"><div class="between"><h2>Permutation settings</h2><button class="icon" data-close="prefs" aria-label="Close"><i data-ic="x"></i></button></div>
+<p class="small">These settings apply to the current analysis and batch export.</p>
+<label>Permutations<select id="perms"><option>999</option><option selected>4999</option><option>9999</option><option>19999</option></select></label>
+<label>Random seed<input id="seed" type="number" value="2026" min="0" max="4294967295" step="1"></label>
+<div class="between"><button id="defaults" class="textbtn">Restore defaults</button><button id="apply" class="primary">Apply</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script id="data" type="application/json">/*DATA*/</script>
+<script id="blank" type="application/json">/*BLANK*/</script>
+<script id="worker">/*WORKER*/</script>
+<script>/*VIEWER*/
+/*EXPORT*/
+/*APP*/</script>
+</body></html>
